@@ -12,9 +12,6 @@ mask_detection/
 ├── prepare.py             # Chuyển nhãn VOC, chia dữ liệu
 ├── run.py                 # Huấn luyện, đánh giá và dự đoán
 ├── requirements.txt
-├── report.md              # Báo cáo thí nghiệm
-├── report.pdf             # Báo cáo trình bày sẵn để nộp
-├── build_report.py        # Tạo lại PDF từ báo cáo Markdown
 ├── data/                  # Dữ liệu đã chuyển đổi (tạo khi chạy)
 └── results/               # Thống kê, mô hình và kết quả thực nghiệm
 ```
