@@ -1,0 +1,33 @@
+{
+  "source_images": 853,
+  "source_objects": {
+    "without_mask": 717,
+    "with_mask": 3232,
+    "mask_weared_incorrect": 123
+  },
+  "excluded_images": 97,
+  "clipped_boxes": 10,
+  "splits": {
+    "train": {
+      "images": 529,
+      "objects": {
+        "0": 1937,
+        "1": 339
+      }
+    },
+    "val": {
+      "images": 113,
+      "objects": {
+        "0": 345,
+        "1": 78
+      }
+    },
+    "test": {
+      "images": 114,
+      "objects": {
+        "0": 326,
+        "1": 143
+      }
+    }
+  }
+}
